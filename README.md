@@ -40,6 +40,15 @@ Only universally recognized household names are used, avoiding obscure edge-case
 
 ---
 
+## 3.1 Standalone Godot Engine Projects
+
+| Game | Folder | Engine | Genre & Core Mechanics |
+| :--- | :--- | :--- | :--- |
+| **HotelRun** | [`HotelRun/`](HotelRun/) | Godot 4.3 (Forward Plus) | 3D First-Person Stealth, Heist & Parkour game with noise-audible physics layers and modular scene/autoload architecture. |
+| **NASA Outpost Command (NSA2026)** | [`NSA2026/`](NSA2026/) | Godot 4.7 (GL Compatibility) | Vault-Tec style space-station life-support simulation blended with 2D top-down room mini-games, 14 buildable rooms, and astronaut lore. |
+
+---
+
 ## 4. Systems Architecture
 
 ### 4.1 Serverless WebRTC Multiplayer (PeerJS + Local BroadcastChannel)
@@ -74,8 +83,10 @@ games/
 │   └── index.html
 ├── crucible/             # Game 4: Crucible $15 Cross-Verse Draft
 │   └── index.html
-└── sieve/                # Game 5: 60s Speedrun 20-Questions Sieve
-    └── index.html
+├── sieve/                # Game 5: 60s Speedrun 20-Questions Sieve
+│   └── index.html
+├── HotelRun/             # Godot 4.3 3D First-Person Stealth, Heist & Parkour
+└── NSA2026/              # Godot 4.7 NASA Outpost Command Space-Station Sim
 ```
 
 ---
